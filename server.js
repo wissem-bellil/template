@@ -14,7 +14,9 @@ const mimeTypes = {
 };
 
 const server = createServer(async (request, response) => {
-  const requestedPath = request.url === '/' ? '/index.html' : request.url.split('?')[0];
+  let requestedPath = request.url === '/' ? '/index.html' : request.url.split('?')[0];
+  if (requestedPath === '/login') requestedPath = '/login.html';
+  if (requestedPath === '/dashboard') requestedPath = '/index.html';
   const filePath = normalize(join(root, requestedPath));
 
   if (!filePath.startsWith(root)) {
