@@ -1,0 +1,158 @@
+@media (max-width: 1200px) {
+  .stats-grid { grid-template-columns:repeat(3, 1fr); }
+  .bottom-grid { grid-template-columns:1fr 1fr; }
+  .bottom-grid .panel:last-child { grid-column:1 / -1; }
+}
+@media (max-width: 840px) {
+  .sidebar { position:fixed; z-index:15; inset:0 auto 0 0; transform:translateX(-100%); transition:.25s; box-shadow:var(--shadow); }
+  .sidebar.open { transform:none; }
+  .menu-toggle { display:block; margin-right:14px; }
+  .topbar { padding:0 18px; }
+  .breadcrumbs { margin-right:auto; }
+  .global-search { width:170px; }
+  .view-container { padding:28px 18px 44px; }
+  .dashboard-grid, .bottom-grid { grid-template-columns:1fr; }
+  .bottom-grid .panel:last-child { grid-column:auto; }
+}
+@media (max-width: 600px) {
+  .topbar { height:64px; }
+  .topbar-actions { gap:10px; }
+  .global-search { width:34px; border:0; }
+  .global-search input { display:none; }
+  .admin-profile div:not(.avatar), .admin-profile .chevron { display:none; }
+  .view-container { padding:24px 14px 36px; }
+  .page-header { display:block; }
+  .page-header h1 { font-size:30px; }
+  .header-actions { margin-top:18px; }
+  .stats-grid { grid-template-columns:repeat(2, 1fr); gap:9px; }
+  .stat-card { min-height:110px; padding:13px; }
+  .stat-value { font-size:22px; margin-top:14px; }
+  .panel { padding:15px; }
+  .chart-panel { min-height:270px; }
+  .chart-wrap { height:190px; }
+  .table-toolbar { display:block; }
+  .toolbar-right { margin-top:12px; }
+  .search-small { min-width:0; width:100%; }
+  .toolbar-right .select-small { flex:1; }
+  .form-grid { grid-template-columns:1fr; }
+  .form-actions { grid-column:auto; }
+  .pagination { display:block; }
+  .pages { margin-top:10px; }
+}
+@media (max-width: 840px) {
+  .view-container:has(.trainers-view) { padding:28px 18px 44px; }
+  .trainer-page-header { display:block; }
+  .trainer-header-actions { justify-content:flex-start; margin-top:20px; }
+}
+@media (max-width: 600px) {
+  .view-container:has(.trainers-view) { padding:24px 14px 36px; }
+  .trainer-header-actions { display:grid; grid-template-columns:1fr 1fr; }
+  .trainer-header-actions button { padding:0 10px; }
+  .trainer-metrics { grid-template-columns:1fr; gap:8px; }
+  .trainer-metric { min-height:88px; }
+  .trainer-row { grid-template-columns:28px 40px minmax(0,1fr) 54px 28px; gap:8px; padding:13px 10px; }
+  .trainer-rank { font-size:24px; }
+  .trainer-avatar { width:40px; height:40px; font-size:13px; }
+  .trainer-identity h2 { font-size:15px; }
+  .trainer-specialty, .trainer-availability { white-space:normal; }
+  .trainer-availability { font-size:11px; }
+  .trainer-score strong { font-size:21px; }
+  .trainer-score span { font-size:10px; }
+  .trainer-actions summary { width:28px; font-size:21px; }
+}
+@media (max-width: 840px) {
+  .view-container:has(.members-view) { padding:28px 18px 44px; }
+  .members-page-header { display:block; }
+  .members-header-actions { justify-content:flex-start; margin-top:18px; }
+}
+@media (max-width: 600px) {
+  .view-container:has(.members-view) { padding:24px 14px 36px; }
+  .members-header-actions { display:grid; grid-template-columns:1fr 1fr; }
+  .members-header-actions button { padding:0 10px; }
+  .members-metrics { grid-template-columns:1fr; gap:8px; }
+  .members-metrics article { min-height:84px; }
+  .members-metrics strong { font-size:36px; }
+  .members-tools { flex-wrap:wrap; }
+  .member-search { width:100%; }
+  .member-sort-label { margin-left:0; }
+  .member-sort { margin-left:auto; }
+  .member-rank-row { grid-template-columns:38px minmax(0,1fr) 58px 28px; gap:9px; padding:12px 10px; }
+  .member-rank-avatar { width:38px; height:38px; font-size:12px; }
+  .member-rank-identity h2 { font-size:15px; }
+  .member-status { display:none; }
+  .member-rank-mobile-status { display:block; }
+  .member-rank-attendance strong { font-size:19px; }
+  .member-rank-attendance span { font-size:10px; }
+  .member-actions summary { width:28px; font-size:21px; }
+}
+@media (max-width: 840px) {
+  .view-container:has(.membership-page-header) { padding:28px 18px 44px; }
+}
+@media (max-width: 600px) {
+  .view-container:has(.membership-page-header) { padding:24px 14px 36px; }
+  .membership-page-header { display:block; }
+  .membership-header-actions { margin-top:18px; }
+  .membership-primary-button { width:100%; }
+  .membership-metrics { grid-template-columns:1fr; gap:8px; }
+  .membership-metrics article { min-height:84px; }
+  .membership-metrics strong { font-size:36px; }
+  .membership-top-actions { align-items:stretch; flex-direction:column-reverse; }
+  .membership-revenue { text-align:right; }
+  .membership-panel .table-toolbar { display:block; }
+  .membership-panel .toolbar-right { margin-top:12px; }
+  .membership-panel .search-small { width:100%; }
+  .membership-panel .pagination { display:block; }
+  .membership-panel .pages { margin-top:10px; }
+}
+@media (max-width: 1100px) {
+  .booking-agenda-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .booking-status-groups { grid-template-columns:1fr; }
+}
+@media (max-width: 840px) {
+  .view-container:has(.bookings-view) { padding:28px 18px 44px; }
+  .bookings-page-header { align-items:flex-start; flex-direction:column; }
+  .booking-header-actions { width:100%; }
+  .bookings-toolbar { align-items:stretch; flex-direction:column; }
+  .booking-search { width:100%; }
+  .booking-view-switch { align-self:flex-start; }
+}
+@media (max-width: 600px) {
+  .view-container:has(.bookings-view) { padding:24px 14px 36px; }
+  .booking-header-actions { display:grid; grid-template-columns:1fr 1fr; }
+  .booking-add-button, .booking-export-button { padding:0 9px; font-size:12px; }
+  .booking-view-switch { width:100%; }
+  .booking-view-switch button { flex:1; padding:0 7px; font-size:11px; }
+  .booking-agenda-grid { grid-template-columns:1fr; }
+  .booking-agenda-day, .booking-status-group { padding:13px; }
+  .booking-card { padding:12px; }
+  .booking-status-pill { font-size:9px; }
+  .booking-status-bar-row { grid-template-columns:82px minmax(0,1fr) 24px; gap:8px; font-size:11px; }
+  .booking-dashboard-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .booking-dashboard-metrics article { min-height:85px; padding:14px; }
+  .booking-dashboard-metrics strong { font-size:29px; }
+  .booking-overview-panel { padding:15px; }
+  .booking-recent-list { grid-template-columns:1fr; }
+}
+@media (max-width: 1100px) {
+  .payment-charts { grid-template-columns:1fr 1fr; }
+}
+@media (max-width: 840px) {
+  .view-container:has(.payments-view) { padding:28px 18px 44px; }
+  .payments-page-header { align-items:flex-start; flex-direction:column; }
+  .payment-charts { grid-template-columns:1fr; }
+  .payment-table-toolbar { align-items:flex-start; flex-direction:column; }
+  .payment-search, .payment-search input { width:100%; }
+  .payment-tabs { max-width:100%; overflow-x:auto; }
+}
+@media (max-width: 600px) {
+  .view-container:has(.payments-view) { padding:24px 14px 36px; }
+  .payments-header-actions { width:100%; }
+  .payments-header-actions button { flex:1; padding:0 8px; font-size:11px; }
+  .payment-metrics { grid-template-columns:1fr; gap:8px; }
+  .payment-metrics article { min-height:104px; }
+  .payment-charts { grid-template-columns:1fr; }
+  .finance-chart { gap:5px; padding-right:0; padding-left:0; }
+  .finance-chart-column > strong { font-size:9px; }
+  .finance-chart-column > span { font-size:10px; }
+  .payment-table-footer { align-items:flex-start; flex-direction:column; }
+}
